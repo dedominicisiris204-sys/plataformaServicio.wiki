@@ -13,3 +13,7 @@ Asegúrate de tener instalado:
 1. Abre tu gestor de MySQL (ej. MySQL Workbench) y crea la base de datos:
    ```sql
    CREATE DATABASE plataforma_servicios;
+spring.datasource.url=jdbc:mysql://localhost:3306/plataforma_servicios
+spring.datasource.username=TU_USUARIO
+spring.datasource.password=TU_CONTRASEÑA
+spring.jpa.hibernate.ddl-auto=update
